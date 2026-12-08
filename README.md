@@ -144,12 +144,13 @@ Data models expressed in JSON Structure.
 - [Commerce Api Orderinput Structure](https://apis.io/json-structure/advance-auto-parts/commerce-api-orderinput-structure/)
 - [Commerce Api Orderlist Structure](https://apis.io/json-structure/advance-auto-parts/commerce-api-orderlist-structure/)
 
-#### JSON-LD (2)
+#### JSON-LD (3)
 
 Linked-data contexts for the provider's vocabulary.
 
 - [Advance Auto Parts Catalog Api Context](https://apis.io/jsonld/advance-auto-parts/advance-auto-parts-catalog-api-context/)
 - [Advance Auto Parts Commerce Api Context](https://apis.io/jsonld/advance-auto-parts/advance-auto-parts-commerce-api-context/)
+- [Advance Auto Parts Context](https://apis.io/jsonld/advance-auto-parts/advance-auto-parts-context/)
 
 #### Vocabulary (1)
 
@@ -197,11 +198,12 @@ Postman and Open Collection request collections.
 - [Advance Auto Parts Catalog Cart Stores API](https://apis.io/collections/advance-auto-parts/open-advance-auto-parts-stores-api/)
 - [Advance Auto Parts Catalog Cart Vehicles API](https://apis.io/collections/advance-auto-parts/open-advance-auto-parts-vehicles-api/)
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Advance Auto Parts — jsonschema rules](https://apis.io/rules/advance-auto-parts/advance-auto-parts-jsonschema-spectral-rules/)
+- [Advance Auto Parts API Rules](https://apis.io/rules/advance-auto-parts/advance-auto-parts-rules/)
 - [Advance Auto Parts API Rules](https://apis.io/rules/advance-auto-parts/advance-auto-parts-spectral-rules/)
 
 #### Security (3)
@@ -249,12 +251,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 42.0** — developing · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 43.4** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 62.3 |
+| Contract quality | 67.8 |
 | Contract governance | 27.3 |
 | Operational transparency | 19.0 |
 | Developer ergonomics | 31.0 |
@@ -289,6 +291,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 36.3** — Horizontal (data, software, accessibility, platform)
 
